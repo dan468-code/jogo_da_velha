@@ -20,6 +20,21 @@ public class Main {
 
             linha = valor("linha", scan);
             coluna = valor("coluna", scan);
+
+            jogo.verificarJogada(linha, coluna, sinal);
+
+            jogo.imprimeTabuleiro();
+
+            if (jogo.verificarGanhador('X')){
+                ganhou = true;
+                System.out.println("Parabéns! Jogador 1 venceu!");
+            } else if (jogo.verificarGanhador('O')){
+                ganhou = true;
+                System.out.println("Parabéns! Jogador 2 venceu!");
+            } else if (jogo.jogada > 9){
+                ganhou = true;
+                System.out.println("Empate! Nenhum dos jogadores venceu...");
+            }
         }
 
 
