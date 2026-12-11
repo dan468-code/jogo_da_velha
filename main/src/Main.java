@@ -26,6 +26,14 @@ public class Main {
         scan.close();
     }
 
+    /**
+     * Solicita ao usuário um valor entre 1 e 3.
+     * Repete a solicitação até que um valor válido seja informado.
+     *
+     * @param tipoValor descrição do valor solicitado ao usuário
+     * @param scan Scanner utilizado para capturar a entrada do usuário
+     * @return o valor inteiro validado (1, 2 ou 3)
+     */
     static int valor(String tipoValor, Scanner scan){
         int valor = 0;
         boolean valorValido = false;

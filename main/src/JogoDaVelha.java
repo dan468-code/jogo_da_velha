@@ -2,13 +2,15 @@ public class JogoDaVelha {
     char[][] tabuleiro = new char[3][3];
     int jogada = 1;
 
+    /**
+     * Valida uma jogada e, se possível, atualiza o tabuleiro.
+     *
+     * @param linha linha escolhida pelo jogador
+     * @param coluna coluna escolhida pelo jogador
+     * @param sinal símbolo utilizado pelo jogador (X ou O)
+     * @return false se a posição estiver ocupada; true se a jogada for válida
+     */
     boolean verificarJogada(int linha, int coluna, char sinal){
-        /**
-         * Recebe a linha, a coluna e o sinal escolhidos pelo jogador.
-         * Verifica se a posição selecionada do tabuleiro está ocupada.
-         * Se estiver ocupada, retorna false.
-         * Caso contrário, atribui o sinal à posição escolhida e retorna true.
-         * */
         if (tabuleiro[linha][coluna] == 'X' || tabuleiro[linha][coluna] == 'O'){
             return false;
         } else {
