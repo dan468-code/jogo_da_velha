@@ -5,6 +5,9 @@ public class Main {
         JogoDaVelha jogo = new JogoDaVelha();
         Scanner scan = new Scanner(System.in);
 
+        System.out.println("Jogador 1 = X");
+        System.out.println("Jogador 2 = O");
+
         boolean ganhou = false; //Flag para while loop
         int linha = 0, coluna = 0;
         char sinal;
@@ -44,10 +47,11 @@ public class Main {
     /**
      * Solicita ao usuário um valor entre 1 e 3.
      * Repete a solicitação até que um valor válido seja informado.
+     * Subtrai 1 do valor informado para convertê-lo em um índice (0, 1 ou 2).
      *
      * @param tipoValor descrição do valor solicitado ao usuário
      * @param scan Scanner utilizado para capturar a entrada do usuário
-     * @return o valor inteiro validado (1, 2 ou 3)
+     * @return o índice correspondente ao valor informado (0, 1 ou 2)
      */
     static int valor(String tipoValor, Scanner scan){
         int valor = 0;
@@ -61,6 +65,7 @@ public class Main {
                 System.out.println("Valor inválido. Tente novamente");
             }
         }
+        valor--;
         return valor;
     }
 }
